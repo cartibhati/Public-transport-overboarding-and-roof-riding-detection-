@@ -1,0 +1,12 @@
+# YOLO weights
+*.pt
+
+# Video files (large media inputs and outputs)
+input/
+outputs/*.mp4
+
+# Python and Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.virtual_documents/
